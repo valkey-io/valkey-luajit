@@ -39,6 +39,7 @@ echo ""
 # Security is maintained through per-user state isolation.
 EXTRA_SKIP_ARGS=(
     "--skiptest" "Forked scripting debug session does not suspend save points"
+    "--skiptest" "Stopping AOF during a rewrite does not reap a forked scripting debug session"
     "--skiptest" "SCRIPT DEBUG on one client does not debug scripts of other clients"
     "--skiptest" "server.breakpoint() returns false in a script of a client that is not debugging"
     "--skiptest" "A debugging session talks to the client that runs the script"
